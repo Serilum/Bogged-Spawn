@@ -1,7 +1,7 @@
 package com.serilum.boggedspawn;
 
-import com.natamus.collective.globalcallbacks.ConfigCallback;
-import com.natamus.collective.objects.SAMObject;
+import com.serilum.collective.globalcallbacks.ConfigCallback;
+import com.serilum.collective.objects.SAMObject;
 import com.serilum.boggedspawn.config.ConfigHandler;
 import com.serilum.boggedspawn.util.Reference;
 import net.minecraft.world.entity.EntityTypes;
